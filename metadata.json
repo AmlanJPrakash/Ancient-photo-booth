@@ -1,0 +1,7 @@
+{
+  "name": "ChronoBooth",
+  "description": "A time-travel photo booth that analyzes your face and inserts you into historical scenes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
